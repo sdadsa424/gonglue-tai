@@ -1,7 +1,7 @@
 import base64, json, os, re, sys, urllib.request
 
 OWNER, REPO, BRANCH = 'sdadsa424', 'gonglue-tai', 'main'
-ROOT = r'C:\Users\老王\WorkBuddy\2026-11-05-10-07-09'
+ROOT = os.environ.get('SITE_ROOT') or os.getcwd()
 FILES = sys.argv[1:] or ['index.html', 'g/cq3d/index.html']
 MSG = os.environ.get('COMMIT_MSG', 'cq3d 分站去掉运营行（安徽游昕网络·官网）')
 
