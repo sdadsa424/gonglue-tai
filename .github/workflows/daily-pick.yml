@@ -1,0 +1,29 @@
+name: daily-pick
+
+# 北京时间每天凌晨 2 点（UTC 18:00）。GitHub 定时有几分钟浮动，属正常。
+on:
+  schedule:
+    - cron: '0 18 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 每日精选轮换并推送
+        env:
+          GHPAT: ${{ secrets.GITHUB_TOKEN }}
+        run: node build/pick-of-day.mjs
