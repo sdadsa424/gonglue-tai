@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-02",
+  "picks": [
+    "ejl-start",
+    "xxtl-start",
+    "ty-start",
+    "luna2-mofu"
+  ],
+  "history": [
+    "ejl-start",
+    "xxtl-start",
+    "ty-start",
+    "luna2-mofu",
+    "ejl-boss",
+    "gc-up1",
+    "lzgsy-fashion",
+    "xxtl-siege"
+  ],
+  "cursor": {
+    "ejl": 1,
+    "xxtl": 1,
+    "ty": 1,
+    "luna2": 1
+  },
+  "gameCursor": 4
+}
