@@ -1,12 +1,16 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "picks": [
-    "ejl-start",
-    "xxtl-start",
-    "ty-start",
-    "luna2-mofu"
+    "cq3d-start",
+    "xxjz-start",
+    "lzgsy-start",
+    "gc-up2"
   ],
   "history": [
+    "cq3d-start",
+    "xxjz-start",
+    "lzgsy-start",
+    "gc-up2",
     "ejl-start",
     "xxtl-start",
     "ty-start",
@@ -20,7 +24,11 @@
     "ejl": 1,
     "xxtl": 1,
     "ty": 1,
-    "luna2": 1
+    "luna2": 1,
+    "cq3d": 1,
+    "xxjz": 1,
+    "lzgsy": 1,
+    "gc": 2
   },
-  "gameCursor": 4
+  "gameCursor": 8
 }
