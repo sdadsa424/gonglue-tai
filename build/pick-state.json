@@ -1,12 +1,16 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "picks": [
-    "cq3d-start",
-    "xxjz-start",
-    "lzgsy-start",
-    "gc-up2"
+    "dbwl-intro",
+    "ejl-class",
+    "xxtl-class",
+    "ty-lineup"
   ],
   "history": [
+    "dbwl-intro",
+    "ejl-class",
+    "xxtl-class",
+    "ty-lineup",
     "cq3d-start",
     "xxjz-start",
     "lzgsy-start",
@@ -21,14 +25,15 @@
     "xxtl-siege"
   ],
   "cursor": {
-    "ejl": 1,
-    "xxtl": 1,
-    "ty": 1,
+    "ejl": 2,
+    "xxtl": 2,
+    "ty": 2,
     "luna2": 1,
     "cq3d": 1,
     "xxjz": 1,
     "lzgsy": 1,
-    "gc": 2
+    "gc": 2,
+    "dbwl": 1
   },
-  "gameCursor": 8
+  "gameCursor": 3
 }
