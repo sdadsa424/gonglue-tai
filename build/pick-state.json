@@ -1,12 +1,16 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "picks": [
-    "dbwl-intro",
-    "ejl-class",
-    "xxtl-class",
-    "ty-lineup"
+    "luna2-stall",
+    "cq3d-card",
+    "xxjz-tiandao",
+    "lzgsy-level"
   ],
   "history": [
+    "luna2-stall",
+    "cq3d-card",
+    "xxjz-tiandao",
+    "lzgsy-level",
     "dbwl-intro",
     "ejl-class",
     "xxtl-class",
@@ -28,12 +32,12 @@
     "ejl": 2,
     "xxtl": 2,
     "ty": 2,
-    "luna2": 1,
-    "cq3d": 1,
-    "xxjz": 1,
-    "lzgsy": 1,
+    "luna2": 2,
+    "cq3d": 2,
+    "xxjz": 2,
+    "lzgsy": 2,
     "gc": 2,
     "dbwl": 1
   },
-  "gameCursor": 3
+  "gameCursor": 7
 }
