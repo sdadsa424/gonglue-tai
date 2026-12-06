@@ -1,12 +1,16 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "picks": [
-    "luna2-stall",
-    "cq3d-card",
-    "xxjz-tiandao",
-    "lzgsy-level"
+    "gc-level",
+    "dbwl-install",
+    "ejl-zero",
+    "xxtl-farm"
   ],
   "history": [
+    "gc-level",
+    "dbwl-install",
+    "ejl-zero",
+    "xxtl-farm",
     "luna2-stall",
     "cq3d-card",
     "xxjz-tiandao",
@@ -29,15 +33,15 @@
     "xxtl-siege"
   ],
   "cursor": {
-    "ejl": 2,
-    "xxtl": 2,
+    "ejl": 3,
+    "xxtl": 3,
     "ty": 2,
     "luna2": 2,
     "cq3d": 2,
     "xxjz": 2,
     "lzgsy": 2,
-    "gc": 2,
-    "dbwl": 1
+    "gc": 3,
+    "dbwl": 2
   },
-  "gameCursor": 7
+  "gameCursor": 2
 }
