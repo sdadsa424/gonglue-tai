@@ -1,12 +1,16 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "picks": [
-    "gc-level",
-    "dbwl-install",
-    "ejl-zero",
-    "xxtl-farm"
+    "ty-pet",
+    "luna2-auto",
+    "cq3d-market",
+    "xxjz-hongchen"
   ],
   "history": [
+    "ty-pet",
+    "luna2-auto",
+    "cq3d-market",
+    "xxjz-hongchen",
     "gc-level",
     "dbwl-install",
     "ejl-zero",
@@ -26,22 +30,18 @@
     "ejl-start",
     "xxtl-start",
     "ty-start",
-    "luna2-mofu",
-    "ejl-boss",
-    "gc-up1",
-    "lzgsy-fashion",
-    "xxtl-siege"
+    "luna2-mofu"
   ],
   "cursor": {
     "ejl": 3,
     "xxtl": 3,
-    "ty": 2,
-    "luna2": 2,
-    "cq3d": 2,
-    "xxjz": 2,
+    "ty": 3,
+    "luna2": 3,
+    "cq3d": 3,
+    "xxjz": 3,
     "lzgsy": 2,
     "gc": 3,
     "dbwl": 2
   },
-  "gameCursor": 2
+  "gameCursor": 6
 }
