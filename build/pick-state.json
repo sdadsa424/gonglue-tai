@@ -1,12 +1,16 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "picks": [
-    "ty-pet",
-    "luna2-auto",
-    "cq3d-market",
-    "xxjz-hongchen"
+    "lzgsy-cls-war",
+    "gc-card",
+    "dbwl-cls",
+    "ejl-boss"
   ],
   "history": [
+    "lzgsy-cls-war",
+    "gc-card",
+    "dbwl-cls",
+    "ejl-boss",
     "ty-pet",
     "luna2-auto",
     "cq3d-market",
@@ -26,22 +30,18 @@
     "cq3d-start",
     "xxjz-start",
     "lzgsy-start",
-    "gc-up2",
-    "ejl-start",
-    "xxtl-start",
-    "ty-start",
-    "luna2-mofu"
+    "gc-up2"
   ],
   "cursor": {
-    "ejl": 3,
+    "ejl": 4,
     "xxtl": 3,
     "ty": 3,
     "luna2": 3,
     "cq3d": 3,
     "xxjz": 3,
-    "lzgsy": 2,
-    "gc": 3,
-    "dbwl": 2
+    "lzgsy": 3,
+    "gc": 4,
+    "dbwl": 3
   },
-  "gameCursor": 6
+  "gameCursor": 1
 }
