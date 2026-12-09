@@ -1,16 +1,12 @@
 {
   "date": "2026-12-09",
   "picks": [
-    "xxtl-siege",
-    "ty-pet-guide",
-    "luna2-skill",
-    "cq3d-drop"
+    "lzgsy-cls-war",
+    "gc-card",
+    "dbwl-cls",
+    "ejl-boss"
   ],
   "history": [
-    "xxtl-siege",
-    "ty-pet-guide",
-    "luna2-skill",
-    "cq3d-drop",
     "lzgsy-cls-war",
     "gc-card",
     "dbwl-cls",
@@ -30,18 +26,22 @@
     "dbwl-intro",
     "ejl-class",
     "xxtl-class",
-    "ty-lineup"
+    "ty-lineup",
+    "cq3d-start",
+    "xxjz-start",
+    "lzgsy-start",
+    "gc-up2"
   ],
   "cursor": {
     "ejl": 4,
-    "xxtl": 4,
-    "ty": 4,
-    "luna2": 4,
-    "cq3d": 4,
+    "xxtl": 3,
+    "ty": 3,
+    "luna2": 3,
+    "cq3d": 3,
     "xxjz": 3,
     "lzgsy": 3,
     "gc": 4,
     "dbwl": 3
   },
-  "gameCursor": 5
+  "gameCursor": 1
 }
