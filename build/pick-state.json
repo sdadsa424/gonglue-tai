@@ -1,20 +1,12 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "picks": [
-    "ejl-level",
-    "xxtl-wqhc",
-    "ty-budget",
-    "luna2-class"
+    "xxtl-siege",
+    "ty-pet-guide",
+    "luna2-skill",
+    "cq3d-drop"
   ],
   "history": [
-    "ejl-level",
-    "xxtl-wqhc",
-    "ty-budget",
-    "luna2-class",
-    "xxjz-faze",
-    "lzgsy-cls-mage",
-    "gc-awaken",
-    "dbwl-pvp",
     "xxtl-siege",
     "ty-pet-guide",
     "luna2-skill",
@@ -30,18 +22,26 @@
     "gc-level",
     "dbwl-install",
     "ejl-zero",
-    "xxtl-farm"
+    "xxtl-farm",
+    "luna2-stall",
+    "cq3d-card",
+    "xxjz-tiandao",
+    "lzgsy-level",
+    "dbwl-intro",
+    "ejl-class",
+    "xxtl-class",
+    "ty-lineup"
   ],
   "cursor": {
-    "ejl": 5,
-    "xxtl": 5,
-    "ty": 5,
-    "luna2": 5,
+    "ejl": 4,
+    "xxtl": 4,
+    "ty": 4,
+    "luna2": 4,
     "cq3d": 4,
-    "xxjz": 4,
-    "lzgsy": 4,
-    "gc": 5,
-    "dbwl": 0
+    "xxjz": 3,
+    "lzgsy": 3,
+    "gc": 4,
+    "dbwl": 3
   },
-  "gameCursor": 4
+  "gameCursor": 5
 }
