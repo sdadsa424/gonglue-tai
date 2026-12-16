@@ -1,12 +1,16 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "picks": [
-    "ejl-level",
-    "xxtl-wqhc",
-    "ty-budget",
-    "luna2-class"
+    "cq3d-class",
+    "xxjz-lianqi",
+    "lzgsy-cls-archer",
+    "gc-equip"
   ],
   "history": [
+    "cq3d-class",
+    "xxjz-lianqi",
+    "lzgsy-cls-archer",
+    "gc-equip",
     "ejl-level",
     "xxtl-wqhc",
     "ty-budget",
@@ -26,22 +30,18 @@
     "ty-pet",
     "luna2-auto",
     "cq3d-market",
-    "xxjz-hongchen",
-    "gc-level",
-    "dbwl-install",
-    "ejl-zero",
-    "xxtl-farm"
+    "xxjz-hongchen"
   ],
   "cursor": {
     "ejl": 5,
     "xxtl": 5,
     "ty": 5,
     "luna2": 5,
-    "cq3d": 4,
-    "xxjz": 4,
-    "lzgsy": 4,
-    "gc": 5,
+    "cq3d": 5,
+    "xxjz": 5,
+    "lzgsy": 5,
+    "gc": 6,
     "dbwl": 0
   },
-  "gameCursor": 4
+  "gameCursor": 8
 }
