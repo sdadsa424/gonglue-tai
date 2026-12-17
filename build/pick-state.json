@@ -1,12 +1,16 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "picks": [
-    "cq3d-class",
-    "xxjz-lianqi",
-    "lzgsy-cls-archer",
-    "gc-equip"
+    "dbwl-intro",
+    "ejl-gear",
+    "xxtl-hongmeng",
+    "ty-grow"
   ],
   "history": [
+    "dbwl-intro",
+    "ejl-gear",
+    "xxtl-hongmeng",
+    "ty-grow",
     "cq3d-class",
     "xxjz-lianqi",
     "lzgsy-cls-archer",
@@ -26,22 +30,18 @@
     "lzgsy-cls-war",
     "gc-card",
     "dbwl-cls",
-    "ejl-boss",
-    "ty-pet",
-    "luna2-auto",
-    "cq3d-market",
-    "xxjz-hongchen"
+    "ejl-boss"
   ],
   "cursor": {
-    "ejl": 5,
-    "xxtl": 5,
-    "ty": 5,
+    "ejl": 6,
+    "xxtl": 6,
+    "ty": 6,
     "luna2": 5,
     "cq3d": 5,
     "xxjz": 5,
     "lzgsy": 5,
     "gc": 6,
-    "dbwl": 0
+    "dbwl": 1
   },
-  "gameCursor": 8
+  "gameCursor": 3
 }
