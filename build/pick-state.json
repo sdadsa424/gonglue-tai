@@ -1,12 +1,16 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "picks": [
-    "luna2-boss",
-    "cq3d-level",
-    "xxjz-longwang",
-    "lzgsy-talent"
+    "gc-hero",
+    "dbwl-install",
+    "ejl-war",
+    "xxtl-taicai"
   ],
   "history": [
+    "gc-hero",
+    "dbwl-install",
+    "ejl-war",
+    "xxtl-taicai",
     "luna2-boss",
     "cq3d-level",
     "xxjz-longwang",
@@ -26,22 +30,18 @@
     "xxjz-faze",
     "lzgsy-cls-mage",
     "gc-awaken",
-    "dbwl-pvp",
-    "xxtl-siege",
-    "ty-pet-guide",
-    "luna2-skill",
-    "cq3d-drop"
+    "dbwl-pvp"
   ],
   "cursor": {
-    "ejl": 6,
-    "xxtl": 6,
+    "ejl": 7,
+    "xxtl": 7,
     "ty": 6,
     "luna2": 6,
     "cq3d": 0,
     "xxjz": 6,
     "lzgsy": 6,
-    "gc": 6,
-    "dbwl": 1
+    "gc": 7,
+    "dbwl": 2
   },
-  "gameCursor": 7
+  "gameCursor": 2
 }
