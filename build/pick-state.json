@@ -1,12 +1,16 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "picks": [
-    "gc-hero",
-    "dbwl-install",
-    "ejl-war",
-    "xxtl-taicai"
+    "ty-attr",
+    "luna2-social",
+    "cq3d-start",
+    "xxjz-caihuan"
   ],
   "history": [
+    "ty-attr",
+    "luna2-social",
+    "cq3d-start",
+    "xxjz-caihuan",
     "gc-hero",
     "dbwl-install",
     "ejl-war",
@@ -26,22 +30,18 @@
     "ejl-level",
     "xxtl-wqhc",
     "ty-budget",
-    "luna2-class",
-    "xxjz-faze",
-    "lzgsy-cls-mage",
-    "gc-awaken",
-    "dbwl-pvp"
+    "luna2-class"
   ],
   "cursor": {
     "ejl": 7,
     "xxtl": 7,
-    "ty": 6,
-    "luna2": 6,
-    "cq3d": 0,
-    "xxjz": 6,
+    "ty": 7,
+    "luna2": 7,
+    "cq3d": 1,
+    "xxjz": 0,
     "lzgsy": 6,
     "gc": 7,
     "dbwl": 2
   },
-  "gameCursor": 2
+  "gameCursor": 6
 }
