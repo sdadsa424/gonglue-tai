@@ -1,12 +1,16 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "picks": [
-    "ty-attr",
-    "luna2-social",
-    "cq3d-start",
-    "xxjz-caihuan"
+    "lzgsy-emblem",
+    "gc-gearup",
+    "dbwl-cls",
+    "ejl-skill"
   ],
   "history": [
+    "lzgsy-emblem",
+    "gc-gearup",
+    "dbwl-cls",
+    "ejl-skill",
     "ty-attr",
     "luna2-social",
     "cq3d-start",
@@ -26,22 +30,18 @@
     "cq3d-class",
     "xxjz-lianqi",
     "lzgsy-cls-archer",
-    "gc-equip",
-    "ejl-level",
-    "xxtl-wqhc",
-    "ty-budget",
-    "luna2-class"
+    "gc-equip"
   ],
   "cursor": {
-    "ejl": 7,
+    "ejl": 8,
     "xxtl": 7,
     "ty": 7,
     "luna2": 7,
     "cq3d": 1,
     "xxjz": 0,
-    "lzgsy": 6,
-    "gc": 7,
-    "dbwl": 2
+    "lzgsy": 7,
+    "gc": 0,
+    "dbwl": 3
   },
-  "gameCursor": 6
+  "gameCursor": 1
 }
