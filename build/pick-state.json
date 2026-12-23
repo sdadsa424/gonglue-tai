@@ -1,12 +1,16 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "picks": [
-    "lzgsy-emblem",
-    "gc-gearup",
-    "dbwl-cls",
-    "ejl-skill"
+    "xxtl-shenmo",
+    "ty-boss",
+    "luna2-mo",
+    "cq3d-card"
   ],
   "history": [
+    "xxtl-shenmo",
+    "ty-boss",
+    "luna2-mo",
+    "cq3d-card",
     "lzgsy-emblem",
     "gc-gearup",
     "dbwl-cls",
@@ -26,22 +30,18 @@
     "dbwl-intro",
     "ejl-gear",
     "xxtl-hongmeng",
-    "ty-grow",
-    "cq3d-class",
-    "xxjz-lianqi",
-    "lzgsy-cls-archer",
-    "gc-equip"
+    "ty-grow"
   ],
   "cursor": {
     "ejl": 8,
-    "xxtl": 7,
-    "ty": 7,
-    "luna2": 7,
-    "cq3d": 1,
+    "xxtl": 8,
+    "ty": 8,
+    "luna2": 8,
+    "cq3d": 2,
     "xxjz": 0,
     "lzgsy": 7,
     "gc": 0,
     "dbwl": 3
   },
-  "gameCursor": 1
+  "gameCursor": 5
 }
