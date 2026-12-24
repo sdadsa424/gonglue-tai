@@ -1,12 +1,16 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "picks": [
-    "xxtl-shenmo",
-    "ty-boss",
-    "luna2-mo",
-    "cq3d-card"
+    "xxjz-start",
+    "lzgsy-enhance",
+    "gc-up1",
+    "dbwl-pvp"
   ],
   "history": [
+    "xxjz-start",
+    "lzgsy-enhance",
+    "gc-up1",
+    "dbwl-pvp",
     "xxtl-shenmo",
     "ty-boss",
     "luna2-mo",
@@ -26,11 +30,7 @@
     "luna2-boss",
     "cq3d-level",
     "xxjz-longwang",
-    "lzgsy-talent",
-    "dbwl-intro",
-    "ejl-gear",
-    "xxtl-hongmeng",
-    "ty-grow"
+    "lzgsy-talent"
   ],
   "cursor": {
     "ejl": 8,
@@ -38,10 +38,10 @@
     "ty": 8,
     "luna2": 8,
     "cq3d": 2,
-    "xxjz": 0,
-    "lzgsy": 7,
-    "gc": 0,
-    "dbwl": 3
+    "xxjz": 1,
+    "lzgsy": 8,
+    "gc": 1,
+    "dbwl": 0
   },
-  "gameCursor": 5
+  "gameCursor": 0
 }
