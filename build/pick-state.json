@@ -1,12 +1,16 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "picks": [
-    "ejl-pk",
-    "xxtl-dabao",
-    "ty-war",
-    "luna2-jobtree"
+    "cq3d-market",
+    "xxjz-tiandao",
+    "lzgsy-potential",
+    "gc-up2"
   ],
   "history": [
+    "cq3d-market",
+    "xxjz-tiandao",
+    "lzgsy-potential",
+    "gc-up2",
     "ejl-pk",
     "xxtl-dabao",
     "ty-war",
@@ -26,22 +30,18 @@
     "ty-attr",
     "luna2-social",
     "cq3d-start",
-    "xxjz-caihuan",
-    "gc-hero",
-    "dbwl-install",
-    "ejl-war",
-    "xxtl-taicai"
+    "xxjz-caihuan"
   ],
   "cursor": {
     "ejl": 9,
     "xxtl": 9,
     "ty": 9,
     "luna2": 9,
-    "cq3d": 2,
-    "xxjz": 1,
-    "lzgsy": 8,
-    "gc": 1,
+    "cq3d": 3,
+    "xxjz": 2,
+    "lzgsy": 9,
+    "gc": 2,
     "dbwl": 0
   },
-  "gameCursor": 4
+  "gameCursor": 8
 }
