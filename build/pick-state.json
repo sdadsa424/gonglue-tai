@@ -1,12 +1,16 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "picks": [
-    "gc-level",
-    "dbwl-install",
-    "ejl-qigong",
-    "xxtl-boss"
+    "ty-gear",
+    "luna2-mofu",
+    "cq3d-class",
+    "xxjz-faze"
   ],
   "history": [
+    "ty-gear",
+    "luna2-mofu",
+    "cq3d-class",
+    "xxjz-faze",
     "gc-level",
     "dbwl-install",
     "ejl-qigong",
@@ -26,22 +30,18 @@
     "ejl-pk",
     "xxtl-dabao",
     "ty-war",
-    "luna2-jobtree",
-    "xxjz-start",
-    "lzgsy-enhance",
-    "gc-up1",
-    "dbwl-pvp"
+    "luna2-jobtree"
   ],
   "cursor": {
     "ejl": 11,
     "xxtl": 11,
-    "ty": 10,
-    "luna2": 0,
-    "cq3d": 4,
-    "xxjz": 3,
+    "ty": 11,
+    "luna2": 1,
+    "cq3d": 5,
+    "xxjz": 4,
     "lzgsy": 10,
     "gc": 3,
     "dbwl": 2
   },
-  "gameCursor": 2
+  "gameCursor": 6
 }
