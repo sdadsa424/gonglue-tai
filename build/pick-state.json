@@ -1,12 +1,16 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "picks": [
-    "ty-gear",
-    "luna2-mofu",
-    "cq3d-class",
-    "xxjz-faze"
+    "lzgsy-scorpion",
+    "gc-card",
+    "dbwl-cls",
+    "ejl-guild"
   ],
   "history": [
+    "lzgsy-scorpion",
+    "gc-card",
+    "dbwl-cls",
+    "ejl-guild",
     "ty-gear",
     "luna2-mofu",
     "cq3d-class",
@@ -26,22 +30,18 @@
     "cq3d-market",
     "xxjz-tiandao",
     "lzgsy-potential",
-    "gc-up2",
-    "ejl-pk",
-    "xxtl-dabao",
-    "ty-war",
-    "luna2-jobtree"
+    "gc-up2"
   ],
   "cursor": {
-    "ejl": 11,
+    "ejl": 12,
     "xxtl": 11,
     "ty": 11,
     "luna2": 1,
     "cq3d": 5,
     "xxjz": 4,
-    "lzgsy": 10,
-    "gc": 3,
-    "dbwl": 2
+    "lzgsy": 0,
+    "gc": 4,
+    "dbwl": 3
   },
-  "gameCursor": 6
+  "gameCursor": 1
 }
